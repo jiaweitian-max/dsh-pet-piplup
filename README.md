@@ -7,7 +7,7 @@
 ![脚本协议](https://img.shields.io/badge/%E8%84%9A%E6%9C%AC-MIT-blue)
 
 <p align="center">
-  <img src="preview/banner.png" width="100%" alt="波加曼 Piplup 动作预览横幅">
+  <img src="preview/cover.png" width="100%" alt="波加曼 Piplup 动作预览横幅">
 </p>
 
 给开源透明桌宠 **[PC2005-cloud/dsh-pet](https://github.com/PC2005-cloud/dsh-pet)** 制作的**波加曼（Piplup）** 角色宠物包。包含 10 支作者自制的透明通道 WebM 动画，与插件的工作状态机（`workStatus`）、拖拽交互和空闲随机链绑定。**纯配置文件 + 素材包，不修改引擎任何代码**，解压安装即可在设置页切换选用。
@@ -45,24 +45,24 @@
 
 <table>
   <tr>
-    <td align="center"><img src="preview/breath.gif" width="220" alt="breath"><br><b>breath</b> · 待机呼吸<br><sub><code>animations.idle</code>（默认状态）</sub></td>
-    <td align="center"><img src="preview/thinking.gif" width="220" alt="thinking"><br><b>thinking</b> · 思考<br><sub><code>workStatus</code> → <code>thinking</code></sub></td>
+    <td align="center"><img src="preview/states/breath.gif" width="220" alt="breath"><br><b>breath</b> · 待机呼吸<br><sub><code>animations.idle</code>（默认状态）</sub></td>
+    <td align="center"><img src="preview/states/thinking.gif" width="220" alt="thinking"><br><b>thinking</b> · 思考<br><sub><code>workStatus</code> → <code>thinking</code></sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="preview/working.gif" width="220" alt="working"><br><b>working</b> · 电脑桌前工作<br><sub><code>workStatus</code> → <code>working</code></sub></td>
-    <td align="center"><img src="preview/tidy.gif" width="220" alt="tidy"><br><b>tidy</b> · 整理结果<br><sub><code>workStatus</code> → <code>result</code></sub></td>
+    <td align="center"><img src="preview/states/working.gif" width="220" alt="working"><br><b>working</b> · 电脑桌前工作<br><sub><code>workStatus</code> → <code>working</code></sub></td>
+    <td align="center"><img src="preview/states/tidy.gif" width="220" alt="tidy"><br><b>tidy</b> · 整理结果<br><sub><code>workStatus</code> → <code>result</code></sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="preview/thankyou.gif" width="220" alt="thank you"><br><b>thank you</b> · 鞠躬行礼<br><sub><code>workStatus</code> → <code>waiting</code>（等待确认）</sub></td>
-    <td align="center"><img src="preview/ahem.gif" width="220" alt="ahem"><br><b>ahem</b> · 咳嗽卖萌<br><sub><code>workStatus</code> → <code>success</code>（完成）</sub></td>
+    <td align="center"><img src="preview/states/thankyou.gif" width="220" alt="thank you"><br><b>thank you</b> · 鞠躬行礼<br><sub><code>workStatus</code> → <code>waiting</code>（等待确认）</sub></td>
+    <td align="center"><img src="preview/states/ahem.gif" width="220" alt="ahem"><br><b>ahem</b> · 咳嗽卖萌<br><sub><code>workStatus</code> → <code>success</code>（完成）</sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="preview/error.gif" width="220" alt="error"><br><b>error</b> · 出错眩晕<br><sub><code>workStatus</code> → <code>error</code></sub></td>
-    <td align="center"><img src="preview/drag.gif" width="220" alt="drag"><br><b>drag</b> · 拖拽互动<br><sub><code>animations.drag</code>（拖拽触发）</sub></td>
+    <td align="center"><img src="preview/states/error.gif" width="220" alt="error"><br><b>error</b> · 出错眩晕<br><sub><code>workStatus</code> → <code>error</code></sub></td>
+    <td align="center"><img src="preview/states/drag.gif" width="220" alt="drag"><br><b>drag</b> · 拖拽互动<br><sub><code>animations.drag</code>（拖拽触发）</sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="preview/doze.gif" width="220" alt="doze"><br><b>doze</b> · 打盹小动作<br><sub><code>categories.小动作</code>（随机池 1）</sub></td>
-    <td align="center"><img src="preview/sleep.gif" width="220" alt="sleep"><br><b>sleep</b> · 趴睡小动作<br><sub><code>categories.小动作</code>（随机池 2）</sub></td>
+    <td align="center"><img src="preview/states/doze.gif" width="220" alt="doze"><br><b>doze</b> · 打盹小动作<br><sub><code>categories.小动作</code>（随机池 1）</sub></td>
+    <td align="center"><img src="preview/states/sleep.gif" width="220" alt="sleep"><br><b>sleep</b> · 趴睡小动作<br><sub><code>categories.小动作</code>（随机池 2）</sub></td>
   </tr>
 </table>
 
@@ -228,8 +228,8 @@ dsh-pet-piplup/
 ├── tools/
 │   └── verify_pack.py            # 离线完整性自检脚本（纯标准库）
 ├── preview/                      # README 展示素材（封面横幅 + 10 张 WebM 直转动图 GIF）
-│   ├── banner.png
-│   └── ...（breath / thinking / working / tidy / thankyou / ahem / error / doze / sleep / drag）
+│   ├── cover.png               # 封面横幅
+│   └── states/                 # 10 张状态动图 GIF（breath / thinking / working / tidy / thankyou / ahem / error / doze / sleep / drag）
 └── pet/                          # 标准 dsh-pet Pet Pack 目录（可直接复制）
     ├── Piplup-config.jsonc       # 宠物配置：状态映射、小动作池、权重与气泡文案
     ├── Piplup-avatar.png         # 设置页与对话列表头像
