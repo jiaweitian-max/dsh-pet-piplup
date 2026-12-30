@@ -1,0 +1,59 @@
+{
+  "pets": [
+    {
+      "id": "piplup-custom",
+      "name": "Piplup（自制版）",
+      "size": 200,
+      "balanceEnabled": false,
+      "whisperEnabled": false,
+      "workStatusEnabled": true,
+      "fixedEnabled": true,
+      "display": "desktop",
+      "position": { "corner": "bottom-right", "marginX": 24, "marginY": 24 },
+      "whisperPrompt": "你是主人桌面上的波加曼，说话自然简短、带一点俏皮。"
+    }
+  ],
+  "font": { "family": "system", "size": 17, "followPet": false },
+  "workStatusTexts": [
+    ["让我想想波…"],
+    ["努力干活波！"],
+    ["整理一下波～"],
+    ["等你确认波～"],
+    ["搞定啦波！"],
+    ["呜…出错波…"]
+  ],
+  "animations": {
+    "idle": ["piplup-breath"],
+    "turn": [],
+    "drag": ["piplup-drag"],
+    "clicks": [],
+    "impacts": [],
+    "moves": {
+      "default": { "minDist": 60, "maxDist": 240, "margin": 20, "leadSec": 2, "tailSec": 2 },
+      "actions": []
+    },
+    "categories": [
+      { "id": "小动作", "weight": 1, "actions": ["piplup-doze", "piplup-sleep"] }
+    ],
+    "events": {
+      "balance": [
+        "piplup-ahem",
+        "piplup-thinking",
+        "piplup-working",
+        "piplup-tidy",
+        "piplup-thankyou",
+        "piplup-error"
+      ],
+      "whisper": ["piplup-ahem"],
+      "workStatus": [
+        "piplup-thinking",
+        "piplup-working",
+        "piplup-tidy",
+        "piplup-thankyou",
+        "piplup-ahem",
+        "piplup-error"
+      ]
+    }
+  },
+  "animationWeights": { "idle": 99, "turn": 0, "move": 0 }
+}
